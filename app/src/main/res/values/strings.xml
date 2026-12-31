@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Voice Easy</string>
+    <string name="app_tagline">Offline Speech Recognition</string>
+    <string name="file_provider_desc">Voice Easy Audio Recordings</string>
+</resources>

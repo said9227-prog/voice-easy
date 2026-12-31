@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Voice Easy</string>
+    <string name="app_tagline">تحويل الكلام إلى نص دون إنترنت</string>
+    <string name="file_provider_desc">تسجيلات Voice Easy الصوتية</string>
+</resources>
